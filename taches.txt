@@ -1,2 +1,2 @@
-2- correction de bugs et optimisation du code pour améliorer les performances
-3- réalisation de tests unitaires et mise a jour de la documentation tchnique 
+2- correction de bugs et optimisation du code pour améliorer les performances3- réalisation de tests unitaires et mise a jour de la documentation tchnique / 1- conception et implémentation de nouvelle fonctionnalité selon les spécification définis2- correction de bugs et optimisation du code pour améliorer les performances 
+
