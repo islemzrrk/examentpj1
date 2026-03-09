@@ -1,1 +1,2 @@
 1- conception et implémentation de nouvelle fonctionnalité selon les spécification définis
+2- correction de bugs et optimisation du code pour améliorer les performances 
