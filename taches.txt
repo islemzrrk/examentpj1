@@ -1,0 +1,2 @@
+2- correction de bugs et optimisation du code pour améliorer les performances
+3- réalisation de tests unitaires et mise a jour de la documentation tchnique 
